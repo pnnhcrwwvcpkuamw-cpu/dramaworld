@@ -1,21 +1,45 @@
-# DramaWorld — independent drama pages
+DRAMAWORLD — EXPANDED VIDEO PACKAGE
 
-## Files
-- `index.html` — visual homepage and featured public playlist
-- `catalog.html` — searchable and filterable drama catalogue
-- `drama.html?id=1` — independent page for each catalogue entry
-- `catalog.json` — catalogue data
-- `app.js` and `styles.css` — site behavior and styling
-- `about.html`, `privacy.html` — supporting pages
+Design: Premium cinematic streaming style.
+Languages: English, Simplified Chinese, Burmese, Khmer, Vietnamese, Indonesian, Thai, Spanish, French, Portuguese, Japanese, Korean and German (the language selector and available interface translations are provided by app.js).
 
-## Deploy
-Upload **all files and folders** in this ZIP to the root of your GitHub Pages repository (the same level as `index.html`). Keep the filenames unchanged.
+Pages:
+- index.html — homepage with featured drama poster cards
+- discover.html — searchable/filterable video catalogue and official channel playlist
+- drama.html?v=VIDEO_ID — individual watch page for each listed video
+- about.html and privacy.html — supporting pages
+- app.js and styles.css — site behavior and styling
+- videos.json — verified title/video ID catalogue
 
-## Important playback limitation
-Each title has its own DramaWorld URL. An individual video is embedded directly only when `verified_video_id` contains a confirmed public YouTube video ID and the uploader permits embedding. The current catalogue has no verified video IDs; for those entries the detail page clearly offers the official channel search instead of pretending an unrelated video is the selected drama.
+CATALOGUE
+This package contains 7 individual video entries:
+- Married to the Secret Lycan King — dfkXIvfFoH0
+- Boss, She Said No Again — 03eo4B_LyZk
+- Mafia's Captive Bride — Yvx8fWxDYEs
+- Pucked by My Brother's Rival — akIu5eEDkOY
+- Touching Your Heartbeat — jAXV6jOWtnY
+- The Bad Boy Who Ruined Me — LYBJMJR9MWw
+- Mafia's Good Girl — oaUnCLYwtaA
 
-The existing featured homepage playlist remains embedded. YouTube controls playback, ads, availability, sign-in prompts and embedding permissions.
+The poster images are loaded from YouTube's thumbnail service using each exact video ID. The individual pages use YouTube's official embedded player. Exact title/video ID matches were checked against public DramaTrap English channel listings. This does not guarantee that every video will allow embedding or play in every country/device.
 
-The catalogue includes 100 rows, but some rows are genre discovery placeholders, not individually verified drama titles. Do not advertise all 100 as verified playable dramas until each entry has an exact verified video ID and permission to embed.
+MORE VIDEOS
+The homepage and Discover page also include the channel's official uploads playlist, which updates as the channel publishes or removes uploads. Visitors can browse more videos in that embedded playlist. To add more individual poster cards, each additional drama needs its exact public video URL/ID checked first. Do not invent IDs or use unrelated poster art.
 
-The language selector currently saves the selected language preference; full page translation is not yet implemented.
+VIDEO RIGHTS AND PLAYBACK
+DramaTrap English states that its dramas are licensed by DramaBox and protected by copyright. This site embeds YouTube's official player only; it does not download, store, edit or re-upload videos. That channel statement is not a separate license granted to DramaWorld. YouTube and the uploader control ads, playback, geographic availability, sign-in prompts and embedding permissions. Some videos may still be unavailable inside the embedded player.
+
+DEPLOY TO GITHUB PAGES
+1. Unzip this package.
+2. Open your existing GitHub repository: dramaworld.
+3. Choose Add file > Upload files.
+4. Upload the files INSIDE this folder to the repository root (same level as index.html), not the outer folder itself.
+5. Replace the old files when GitHub asks. Keep filenames unchanged.
+6. Commit the changes to the main branch.
+7. Wait for the Pages deployment to finish, then hard-refresh the site (Ctrl+F5 on Windows).
+
+Your site:
+https://pnnhcrwwvcpkuamw-cpu.github.io/dramaworld/
+
+IMPORTANT
+YouTube may still show its own sign-in, age, regional or embedding restrictions. Increasing the number of cards cannot bypass those restrictions.
